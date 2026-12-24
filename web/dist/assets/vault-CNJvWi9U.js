@@ -1,0 +1,1 @@
+var e={rovinj:{lat:45.0823,lon:13.6349},hongkong:{lat:22.3066,lon:114.17},longyearbyen:{lat:78.2186,lon:15.6401}};export{e as VAULT};

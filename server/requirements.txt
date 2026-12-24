@@ -1,0 +1,5 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+SQLAlchemy>=2.0
+# to use Postgres, also install a driver and set DATABASE_URL, for example:
+# psycopg[binary]>=3.2

@@ -1,0 +1,319 @@
+{
+ "rovinj": {
+  "lat": 45.0823,
+  "lon": 13.6349,
+  "evidence": {
+   "plaque": 3,
+   "menu": 2,
+   "plate": 3,
+   "tower": 3,
+   "sunset": 3,
+   "boat": 2,
+   "bells": 1
+  },
+  "deductions": [
+   {
+    "id": "d1",
+    "needs": [
+     [
+      "plaque",
+      "menu"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d2",
+    "needs": [
+     [
+      "tower",
+      "plaque"
+     ],
+     [
+      "tower",
+      "bells"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d3",
+    "needs": [
+     [
+      "tower",
+      "sunset"
+     ],
+     [
+      "sunset",
+      "plaque"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d4",
+    "needs": [
+     [
+      "plate",
+      "plaque"
+     ],
+     [
+      "plate",
+      "menu"
+     ],
+     [
+      "plate",
+      "sunset"
+     ],
+     [
+      "plate",
+      "tower"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d5",
+    "needs": [
+     [
+      "boat",
+      "plaque"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "t1",
+    "needs": [
+     [
+      "tower",
+      "menu"
+     ],
+     [
+      "boat",
+      "menu"
+     ]
+    ],
+    "trap": true
+   }
+  ],
+  "hints": [
+   1,
+   1,
+   2
+  ]
+ },
+ "hongkong": {
+  "lat": 22.3066,
+  "lon": 114.17,
+  "evidence": {
+   "temple": 3,
+   "taxi": 2,
+   "look": 3,
+   "pawn": 2,
+   "mahjong": 2,
+   "tea": 1,
+   "ticks": 2
+  },
+  "deductions": [
+   {
+    "id": "d1",
+    "needs": [
+     [
+      "look",
+      "taxi"
+     ],
+     [
+      "look",
+      "ticks"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d2",
+    "needs": [
+     [
+      "temple",
+      "pawn"
+     ],
+     [
+      "temple",
+      "mahjong"
+     ],
+     [
+      "temple",
+      "tea"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d3",
+    "needs": [
+     [
+      "mahjong",
+      "tea"
+     ],
+     [
+      "mahjong",
+      "pawn"
+     ],
+     [
+      "pawn",
+      "tea"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d4",
+    "needs": [
+     [
+      "taxi",
+      "temple"
+     ],
+     [
+      "taxi",
+      "pawn"
+     ],
+     [
+      "taxi",
+      "mahjong"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d5",
+    "needs": [
+     [
+      "ticks",
+      "temple"
+     ],
+     [
+      "ticks",
+      "taxi"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "t1",
+    "needs": [
+     [
+      "temple",
+      "look"
+     ]
+    ],
+    "trap": true
+   }
+  ],
+  "hints": [
+   1,
+   1,
+   2
+  ]
+ },
+ "longyearbyen": {
+  "lat": 78.2186,
+  "lon": 15.6401,
+  "evidence": {
+   "message": 3,
+   "bear": 3,
+   "plate": 3,
+   "stilts": 2,
+   "clock": 3,
+   "trestle": 2,
+   "aurora": 2,
+   "huskies": 1
+  },
+  "deductions": [
+   {
+    "id": "d1",
+    "needs": [
+     [
+      "clock",
+      "message"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d2",
+    "needs": [
+     [
+      "aurora",
+      "clock"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d3",
+    "needs": [
+     [
+      "bear",
+      "plate"
+     ],
+     [
+      "bear",
+      "trestle"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d4",
+    "needs": [
+     [
+      "plate",
+      "stilts"
+     ],
+     [
+      "plate",
+      "message"
+     ],
+     [
+      "plate",
+      "clock"
+     ],
+     [
+      "plate",
+      "trestle"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "d5",
+    "needs": [
+     [
+      "stilts",
+      "trestle"
+     ]
+    ],
+    "trap": false
+   },
+   {
+    "id": "t1",
+    "needs": [
+     [
+      "bear",
+      "stilts"
+     ],
+     [
+      "bear",
+      "huskies"
+     ]
+    ],
+    "trap": true
+   }
+  ],
+  "hints": [
+   1,
+   1,
+   2
+  ]
+ }
+}

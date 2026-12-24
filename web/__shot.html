@@ -1,0 +1,7 @@
+<!doctype html><style>body{margin:0;background:#000}canvas{width:100vw;height:100vh;display:block}</style><canvas id=c></canvas><script type=module>
+import { View } from '/src/engine/view.ts'; import { WORLDS } from '/src/world/index.ts'; import * as THREE from 'three';
+const v = new View(document.getElementById('c')); window.v = v; window.THREE = THREE; window.WORLDS = WORLDS; v.r.debug.onShaderError = (gl, p, vs, fs) => { const s = gl.getShaderInfoLog(fs) || gl.getShaderInfoLog(vs) || gl.getProgramInfoLog(p); console.log('SHADERERR', s.slice(0, 900)); window.err = 1; };
+window.load = async (id, q='high') => { v.q = q; v.resize(innerWidth, innerHeight, true); const w = WORLDS[id](); await v.load(w); try { const m = await import('/src/engine/particles.ts'); window.parts = m.addParticles(v, w); } catch (e) { console.log('noparts', e.message) } if (id === 'hq') { const { makeHolo } = await import('/src/engine/holo.ts'); const h = await makeHolo(v, [{lat:45.08,lon:13.63,on:true},{lat:22.3,lon:114.17,on:false},{lat:78.2,lon:15.6,on:true}]); h.tick(4); } return 1; };
+window.look = (p, yaw, pitch = 0, fov = 62) => { v.cam.position.set(...p); v.cam.rotation.set(pitch, yaw, 0, 'YXZ'); v.cam.fov = fov; v.cam.updateProjectionMatrix(); };
+window.snap = (t = 3) => { v.time = t; if (window.parts) window.parts(.016, v.cam.position); v.render(0); return document.getElementById('c').toDataURL('image/jpeg', .9); };
+window.ready = 1;</script>
